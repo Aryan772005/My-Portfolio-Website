@@ -19,7 +19,7 @@ export function SectionHeading({ eyebrow, title, description, align = 'center', 
   return (
     <div
       className={cn(
-        'relative mb-14 flex flex-col gap-4 md:mb-20',
+        'relative mb-10 flex flex-col gap-3 sm:mb-14 sm:gap-4 md:mb-20',
         centered ? 'items-center text-center' : 'items-start text-left',
         className,
       )}
@@ -55,7 +55,7 @@ export function SectionHeading({ eyebrow, title, description, align = 'center', 
       )}
 
       {}
-      <h2 className="text-4xl leading-[1.05] sm:text-5xl md:text-6xl">
+      <h2 className="text-3xl leading-[1.05] sm:text-5xl md:text-6xl">
         <MaskWords
           delay={0.06}
           stagger={0.075}
@@ -71,7 +71,7 @@ export function SectionHeading({ eyebrow, title, description, align = 'center', 
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.8, delay: 0.18, ease: [0.16, 1, 0.3, 1] }}
-          className={cn('max-w-2xl text-base leading-relaxed text-smoke md:text-lg', centered && 'mx-auto')}
+          className={cn('max-w-2xl text-sm leading-relaxed text-smoke sm:text-base md:text-lg', centered && 'mx-auto')}
         >
           {description}
         </motion.p>

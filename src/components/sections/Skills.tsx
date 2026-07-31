@@ -114,7 +114,7 @@ export function Skills() {
       />
 
       {}
-      <div className="mb-10 flex flex-wrap items-center justify-center gap-2">
+      <div className="no-scrollbar mb-8 -mx-4 flex items-center gap-2 overflow-x-auto px-4 sm:mx-0 sm:mb-10 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
         {[{ id: 'all', title: 'All' }, ...skillCategories].map((cat, i) => {
           const isActive = activeId === cat.id
           return (
@@ -130,7 +130,7 @@ export function Skills() {
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.94 }}
               className={cn(
-                'relative rounded-full px-4 py-2 font-display text-[0.8rem] font-semibold transition-colors duration-300',
+                'relative shrink-0 rounded-full px-4 py-2 font-display text-[0.8rem] font-semibold transition-colors duration-300',
                 isActive ? 'text-white' : 'text-smoke hover:text-white',
               )}
             >
@@ -154,7 +154,7 @@ export function Skills() {
       </div>
 
       {}
-      <motion.div layout className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <motion.div layout className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
         <AnimatePresence mode="popLayout">
           {visible.map((category, index) => {
             const Icon = categoryIcons[category.icon]

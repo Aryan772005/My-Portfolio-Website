@@ -40,7 +40,7 @@ export function FollowMe() {
   const [open, setOpen] = useState(false)
 
   return (
-    <div className="fixed bottom-6 left-5 z-[80] hidden md:block">
+    <div className="fixed bottom-4 left-4 z-[80] md:bottom-6 md:left-5">
       <AnimatePresence>
         {open && (
           <motion.div

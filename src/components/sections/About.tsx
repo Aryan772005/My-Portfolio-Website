@@ -74,7 +74,7 @@ export function About() {
         description="I turn data into insight, secure systems against threats, and build the interfaces that make it all usable — from the data pipeline to the pixel."
       />
 
-      <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
+      <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
         {}
         <div ref={revealRef} className="flex flex-col gap-5">
           {STORY.map((item, i) => {
@@ -179,7 +179,7 @@ export function About() {
       </div>
 
       {}
-      <div className="mt-14 grid grid-cols-2 gap-3.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-5">
+      <div className="mt-10 grid grid-cols-2 gap-2.5 sm:mt-14 sm:gap-4 md:grid-cols-3 lg:grid-cols-5">
         {stats.map((stat, i) => (
           <motion.div
             key={stat.label}

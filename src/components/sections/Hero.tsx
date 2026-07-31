@@ -36,7 +36,7 @@ export function Hero() {
     <section
       ref={sectionRef}
       id="home"
-      className="relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden pt-28 pb-20"
+      className="relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden px-4 pt-20 pb-14 sm:pt-28 sm:pb-20"
     >
       <SecurityField />
       {}
@@ -54,7 +54,7 @@ export function Hero() {
       {}
       <motion.div
         style={reduced ? undefined : { y: contentY, opacity: contentOpacity, scale: contentScale }}
-        className="relative z-10 mx-auto flex w-full max-w-[84rem] flex-col items-center gap-10 px-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:gap-16"
+        className="relative z-10 mx-auto flex w-full max-w-[84rem] flex-col-reverse items-center gap-8 sm:gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16"
       >
         {}
         <div className="flex w-full flex-col items-center text-center lg:max-w-2xl lg:items-start lg:text-left">
@@ -63,7 +63,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 18, filter: 'blur(8px)' }}
             animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
             transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-            className="glass mb-7 inline-flex items-center gap-2.5 rounded-full px-4 py-2"
+            className="glass mb-5 inline-flex items-center gap-2.5 rounded-full px-3 py-1.5 sm:mb-7 sm:px-4 sm:py-2"
           >
             <span className="relative flex h-2 w-2">
               <span
@@ -85,7 +85,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 34, filter: 'blur(14px)' }}
             animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
             transition={{ duration: 1.05, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
-            className="font-display text-[2.65rem] leading-[0.95] font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]"
+            className="font-display text-[2.1rem] leading-[0.95] font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]"
           >
             <span className="block text-white">Aryan Singh</span>
             <span className="grad-text block">Tariani</span>
@@ -104,7 +104,7 @@ export function Hero() {
             />
             <TypingText
               words={profile.roles}
-              className="font-display text-lg font-semibold tracking-tight sm:text-2xl lg:text-[1.7rem]"
+              className="font-display text-base font-semibold tracking-tight sm:text-2xl lg:text-[1.7rem]"
             />
           </motion.div>
 
@@ -113,7 +113,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.62, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-6 max-w-xl text-[0.95rem] leading-relaxed text-smoke sm:text-lg"
+            className="mt-4 max-w-xl text-[0.85rem] leading-relaxed text-smoke sm:mt-6 sm:text-lg"
           >
             {profile.subtitle}
           </motion.p>
@@ -123,7 +123,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.76, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-10 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
+            className="mt-7 flex flex-col items-stretch gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center lg:justify-start"
           >
             <MagneticButton
               size="lg"
@@ -153,7 +153,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.92 }}
-            className="mt-10 flex items-center gap-3"
+            className="mt-7 flex items-center gap-3 sm:mt-10"
           >
             <span className="hidden font-mono text-[0.62rem] tracking-[0.24em] text-smoke/45 uppercase sm:block">
               Find me
@@ -202,7 +202,7 @@ export function Hero() {
           transition={{ duration: 1.2, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
           className="relative shrink-0"
         >
-          <div className="group relative h-[21rem] w-[16rem] sm:h-[25rem] sm:w-[19rem] lg:h-[29rem] lg:w-[22rem]">
+          <div className="group relative h-[16rem] w-[12rem] sm:h-[25rem] sm:w-[19rem] lg:h-[29rem] lg:w-[22rem]">
             {}
             <span
               aria-hidden
@@ -293,7 +293,7 @@ export function Hero() {
               initial={{ opacity: 0, scale: 0.5, y: 14 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{ delay: 1.15, duration: 0.7, ease: [0.34, 1.56, 0.64, 1] }}
-              className="glass-strong absolute -right-2 bottom-6 animate-float-slow rounded-2xl px-4 py-2.5 sm:-right-6"
+              className="glass-strong absolute -right-1 bottom-4 animate-float-slow rounded-xl px-3 py-2 sm:-right-6 sm:bottom-6 sm:rounded-2xl sm:px-4 sm:py-2.5"
             >
               <p className="font-mono text-[0.58rem] tracking-[0.2em] text-smoke/70 uppercase">Focus</p>
               <p className="font-display text-sm font-bold text-white">AI / ML</p>
@@ -303,7 +303,7 @@ export function Hero() {
               initial={{ opacity: 0, scale: 0.5, y: 14 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{ delay: 1.3, duration: 0.7, ease: [0.34, 1.56, 0.64, 1] }}
-              className="glass-strong absolute -left-2 top-8 animate-float rounded-2xl px-4 py-2.5 sm:-left-8"
+              className="glass-strong absolute -left-1 top-6 animate-float rounded-xl px-3 py-2 sm:-left-8 sm:top-8 sm:rounded-2xl sm:px-4 sm:py-2.5"
               style={{ animationDelay: '-3s' }}
             >
               <p className="font-mono text-[0.58rem] tracking-[0.2em] text-smoke/70 uppercase">Based in</p>
