@@ -262,7 +262,7 @@ export function Hero() {
                 height={480}
                 loading="eager"
                 
-                fetchpriority="high"
+                fetchPriority="high"
                 onError={(e) => {
                   
                   const img = e.currentTarget
