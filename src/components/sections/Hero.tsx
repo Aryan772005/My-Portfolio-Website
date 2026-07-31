@@ -303,7 +303,7 @@ export function Hero() {
               initial={{ opacity: 0, scale: 0.5, y: 14 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{ delay: 1.3, duration: 0.7, ease: [0.34, 1.56, 0.64, 1] }}
-              className="glass-strong absolute -left-1 top-6 animate-float rounded-xl px-3 py-2 sm:-left-8 sm:top-8 sm:rounded-2xl sm:px-4 sm:py-2.5"
+              className="glass-strong absolute -left-3 -top-3 animate-float rounded-xl px-3 py-2 sm:-left-8 sm:top-8 sm:rounded-2xl sm:px-4 sm:py-2.5"
               style={{ animationDelay: '-3s' }}
             >
               <p className="font-mono text-[0.58rem] tracking-[0.2em] text-smoke/70 uppercase">Based in</p>
