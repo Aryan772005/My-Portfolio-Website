@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { readAccentRgb } from '@/hooks/useAccent'
 
-const GLYPHS = 'アイウエオカキクケコサシスセソタチツテトナニヌネノ0123456789ABCDEFΣΔΩλπ<>{}[]
+const GLYPHS = 'アイウエオカキクケコサシスセソタチツテトナニヌネノ0123456789ABCDEFΣΔΩλπ<>{}[]'
 export function MatrixRain({ active }: { active: boolean }) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
