@@ -54,29 +54,58 @@ export function Navbar() {
               : 'mx-4 h-16 border border-transparent sm:mx-8',
           )}
         >
-          {}
-          <button
-            type="button"
-            onClick={() => go('#home')}
-            aria-label="Back to top"
-            className="group flex shrink-0 items-center gap-2.5"
-          >
-            <span className="relative grid h-9 w-9 place-items-center">
-              <span
-                className="absolute inset-0 rounded-xl transition-transform duration-500 group-hover:rotate-[130deg]"
-                style={{
-                  background: 'linear-gradient(135deg, rgb(var(--accent-rgb)), rgb(var(--accent3-rgb)))',
-                  boxShadow: '0 0 22px -6px rgb(var(--accent-rgb) / 0.85)',
-                }}
-              />
-              <span className="relative font-display text-[0.7rem] font-extrabold text-white">
-                {profile.initials}
+          {/* Left Side: Burger (Mobile) & Logo (Desktop) */}
+          <div className="flex shrink-0 items-center">
+            {/* Burger Menu (Mobile Only) */}
+            <button
+              type="button"
+              onClick={() => setMenuOpen((v) => !v)}
+              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={menuOpen}
+              className="glass grid h-10 w-10 shrink-0 place-items-center rounded-full text-white shadow-xl lg:hidden"
+              style={{
+                background: 'rgb(var(--accent-rgb) / 0.15)',
+                border: '1px solid rgb(var(--accent-rgb) / 0.3)',
+              }}
+            >
+              <AnimatePresence mode="wait" initial={false}>
+                <motion.span
+                  key={menuOpen ? 'x' : 'menu'}
+                  initial={{ rotate: -90, opacity: 0 }}
+                  animate={{ rotate: 0, opacity: 1 }}
+                  exit={{ rotate: 90, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                  className="grid place-items-center"
+                >
+                  {menuOpen ? <X size={18} /> : <Menu size={18} />}
+                </motion.span>
+              </AnimatePresence>
+            </button>
+
+            {/* Logo (Desktop Only) */}
+            <button
+              type="button"
+              onClick={() => go('#home')}
+              aria-label="Back to top"
+              className="group hidden shrink-0 items-center gap-2.5 lg:flex"
+            >
+              <span className="relative grid h-9 w-9 place-items-center">
+                <span
+                  className="absolute inset-0 rounded-xl transition-transform duration-500 group-hover:rotate-[130deg]"
+                  style={{
+                    background: 'linear-gradient(135deg, rgb(var(--accent-rgb)), rgb(var(--accent3-rgb)))',
+                    boxShadow: '0 0 22px -6px rgb(var(--accent-rgb) / 0.85)',
+                  }}
+                />
+                <span className="relative font-display text-[0.7rem] font-extrabold text-white">
+                  {profile.initials}
+                </span>
               </span>
-            </span>
-            <span className="hidden font-display text-sm font-bold tracking-tight text-white sm:block">
-              Aryan<span style={{ color: 'rgb(var(--accent3-rgb))' }}>.</span>
-            </span>
-          </button>
+              <span className="hidden font-display text-sm font-bold tracking-tight text-white sm:block">
+                Aryan<span style={{ color: 'rgb(var(--accent3-rgb))' }}>.</span>
+              </span>
+            </button>
+          </div>
 
           {}
           <ul className="hidden items-center gap-0.5 lg:flex">
@@ -129,31 +158,6 @@ export function Navbar() {
               <Download size={13} className="relative transition-transform duration-300 group-hover:translate-y-0.5" />
               <span className="relative">Resume</span>
             </a>
-
-            <button
-              type="button"
-              onClick={() => setMenuOpen((v) => !v)}
-              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={menuOpen}
-              className="glass grid h-10 w-10 shrink-0 place-items-center rounded-full text-white shadow-xl lg:hidden"
-              style={{
-                background: 'rgb(var(--accent-rgb) / 0.15)',
-                border: '1px solid rgb(var(--accent-rgb) / 0.3)',
-              }}
-            >
-              <AnimatePresence mode="wait" initial={false}>
-                <motion.span
-                  key={menuOpen ? 'x' : 'menu'}
-                  initial={{ rotate: -90, opacity: 0 }}
-                  animate={{ rotate: 0, opacity: 1 }}
-                  exit={{ rotate: 90, opacity: 0 }}
-                  transition={{ duration: 0.2 }}
-                  className="grid place-items-center"
-                >
-                  {menuOpen ? <X size={18} /> : <Menu size={18} />}
-                </motion.span>
-              </AnimatePresence>
-            </button>
           </div>
         </nav>
       </motion.header>
