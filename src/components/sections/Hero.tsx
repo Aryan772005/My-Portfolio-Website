@@ -54,14 +54,14 @@ export function Hero() {
       {}
       <motion.div
         style={reduced ? undefined : { y: contentY, opacity: contentOpacity, scale: contentScale }}
-        className="relative z-10 mx-auto flex w-full max-w-[84rem] flex-col-reverse items-center gap-8 sm:gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16"
+        className="relative z-10 mx-auto flex w-full max-w-[84rem] flex-col items-center gap-8 sm:gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16"
       >
         {}
         <div className="flex w-full flex-col items-center text-center lg:max-w-2xl lg:items-start lg:text-left">
           {}
           <motion.div
-            initial={{ opacity: 0, y: 18, filter: 'blur(8px)' }}
-            animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="glass mb-5 inline-flex items-center gap-2.5 rounded-full px-3 py-1.5 sm:mb-7 sm:px-4 sm:py-2"
           >
@@ -82,8 +82,8 @@ export function Hero() {
 
           {}
           <motion.h1
-            initial={{ opacity: 0, y: 34, filter: 'blur(14px)' }}
-            animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+            initial={{ opacity: 0, y: 34 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.05, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
             className="font-display text-[2.1rem] leading-[0.95] font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]"
           >
@@ -197,10 +197,10 @@ export function Hero() {
 
         {}
         <motion.div
-          initial={{ opacity: 0, scale: 0.75, filter: 'blur(20px)' }}
-          animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
+          initial={{ opacity: 0, scale: 0.75 }}
+          animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
-          className="relative shrink-0"
+          className="relative shrink-0 mt-8 lg:mt-0"
         >
           <div className="group relative h-[16rem] w-[12rem] sm:h-[25rem] sm:w-[19rem] lg:h-[29rem] lg:w-[22rem]">
             {}
