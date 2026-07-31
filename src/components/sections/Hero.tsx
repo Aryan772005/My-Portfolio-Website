@@ -54,7 +54,7 @@ export function Hero() {
       {}
       <motion.div
         style={reduced ? undefined : { y: contentY, opacity: contentOpacity, scale: contentScale }}
-        className="relative z-10 mx-auto flex w-full max-w-[84rem] flex-col items-center gap-8 sm:gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16"
+        className="relative z-10 mx-auto flex w-full max-w-[84rem] flex-col-reverse items-center gap-6 sm:gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16"
       >
         {}
         <div className="flex w-full flex-col items-center text-center lg:max-w-2xl lg:items-start lg:text-left">
@@ -85,7 +85,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 34 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.05, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
-            className="font-display text-[2.1rem] leading-[0.95] font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]"
+            className="font-display text-[1.85rem] leading-[0.95] font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]"
           >
             <span className="block text-white">Aryan Singh</span>
             <span className="grad-text block">Tariani</span>
@@ -113,7 +113,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.62, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-4 max-w-xl text-[0.85rem] leading-relaxed text-smoke sm:mt-6 sm:text-lg"
+            className="mt-3 max-w-xl text-[0.8rem] leading-relaxed text-smoke sm:mt-6 sm:text-lg"
           >
             {profile.subtitle}
           </motion.p>
@@ -123,7 +123,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.76, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-7 flex flex-col items-stretch gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center lg:justify-start"
+            className="mt-5 flex flex-col items-stretch gap-2.5 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center lg:justify-start"
           >
             <MagneticButton
               size="lg"
@@ -153,7 +153,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.92 }}
-            className="mt-7 flex items-center gap-3 sm:mt-10"
+            className="mt-5 flex items-center justify-center gap-3 sm:mt-10"
           >
             <span className="hidden font-mono text-[0.62rem] tracking-[0.24em] text-smoke/45 uppercase sm:block">
               Find me
@@ -200,9 +200,9 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.75 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
-          className="relative shrink-0 mt-8 lg:mt-0"
+          className="relative shrink-0 mt-4 lg:mt-0"
         >
-          <div className="group relative h-[16rem] w-[12rem] sm:h-[25rem] sm:w-[19rem] lg:h-[29rem] lg:w-[22rem]">
+          <div className="group relative h-[14rem] w-[10.5rem] sm:h-[25rem] sm:w-[19rem] lg:h-[29rem] lg:w-[22rem]">
             {}
             <span
               aria-hidden

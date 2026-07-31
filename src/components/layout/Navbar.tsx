@@ -135,7 +135,11 @@ export function Navbar() {
               onClick={() => setMenuOpen((v) => !v)}
               aria-label={menuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={menuOpen}
-              className="glass grid h-10 w-10 place-items-center rounded-full text-white lg:hidden"
+              className="glass grid h-10 w-10 shrink-0 place-items-center rounded-full text-white shadow-xl lg:hidden"
+              style={{
+                background: 'rgb(var(--accent-rgb) / 0.15)',
+                border: '1px solid rgb(var(--accent-rgb) / 0.3)',
+              }}
             >
               <AnimatePresence mode="wait" initial={false}>
                 <motion.span
